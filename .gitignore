@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model artifacts
+checkpoints/
+*.pth
+*.pt
+
+# Output images
+outputs/
+*.png
+
+# Preprocessed data (large)
+preprocessed_slices/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
